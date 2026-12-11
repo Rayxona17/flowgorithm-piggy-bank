@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="piggy-bank"/>
+        <attribute name="authors" value="Komilova-Rayxona"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 10:36:50 "/>
+        <attribute name="created" value="S29taWxvdmEtUmF5eG9uYTtQQy0wODsyMDI2LTEyLTExOyIxMDoyMjo1NSAiOzMwOTg="/>
+        <attribute name="edited" value="S29taWxvdmEtUmF5eG9uYTtQQy0wODsyMDI2LTEyLTExOyIxMDozNjo1MCAiOzI7MzIwNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1094;&#1077;&#1083;&#1100;:&quot;" newline="True"/>
+            <declare name="Goal" type="Integer" array="False" size=""/>
+            <input variable="Goal"/>
+            <output expression="&quot;Goal&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
